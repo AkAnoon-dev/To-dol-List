@@ -1,0 +1,30 @@
+.list {
+ height: 30px;
+  font-size: larger;
+}
+
+.datepick{
+    height: 30px;
+    font-size: large;
+}
+
+.btn1{
+    height: 30px;
+    font-size: medium;
+    background-color: rgb(2, 169, 2);
+}
+
+.btn2{
+  background-color: rgb(250, 23, 23);
+  color: white;
+    height: 30px;
+    font-size: medium;
+
+}
+
+.listP,.box2{
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 10px;
+  row-gap: 10px;
+}
